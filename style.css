@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(120deg,#004aad,#cb6ce6);
+    background-repeat: no-repeat;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    height: 80px;
+}
+header img{
+    border: 2px solid #fff;
+    margin-top: 10px;
+    height: 50px;
+    width: 100px;
+
+}
+.nav-option a{
+    margin-left: 10px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+
+}
+.icon a{
+    margin-left: 10px;
+    color: #fff;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.image img{
+    height: 250px;
+    width: 200px;
+    border-radius: 25px;
+}
+.content h1,
+.content p{
+    color: #fff;
+    margin-top: 15px;
+    /* max-width: 800px; */
+}
+#DBTN{
+    margin-top: 20px;
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #E78B48;
+    color: #fff;
+    cursor: pointer;
+}
+.Projects{
+    display: flex;
+    gap: 20px 20px;
+    flex-wrap: wrap;
+    height: auto;
+    width: 100%;
+    justify-content: center;
+
+}
+.Projects img{
+    height: 250px;
+    width: 400px;
+    object-fit: cover;
+}
+.Heading{
+    margin-top: 20px;
+    text-align: center;
+    color: #fff;
+}
+.About{
+    border: 4px solid #fff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+.certificates{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height:auto;
+    width: 100%;
+}
+.certificates img{
+    height: 250px;
+    width: 350px;
+    gap: 20px 20px;
+    margin: 10px 20px;
+    border-radius: 20px;
+    border:4px solid #fff;
+    margin-left: 40px;
+
+}
+.internship{
+    display: flex;
+    justify-content: center;   /* Centers horizontally */
+    align-items: center;       /* Centers vertically (optional) */
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.internship img{
+    height: 450px;
+    width: 350px;
+    border-radius: 20px;
+    border:4px solid #fff;
+    margin: 20px 0;
+}
+
+.contact{
+    display: flex;
+    height: auto;
+    width: auto;
+    flex-wrap: wrap;
+    color: #fff;
+    padding: 2px;
+    border-radius: 50px;
+    justify-content:space-around;
+    border: 4px solid #fff;
+    align-items: center;
+    margin: 20px 100px;
+}
+.contact .form label{
+    display: block;
+    padding: 20px;
+    text-align: center;
+}
+.contact .form input,
+.contact .form textarea{
+    width: 250px;
+    margin: 10px auto;
+}
+.contact .form textarea{
+    border: 2px solid #000;
+    border-radius: 20px;
+    padding: 5px;
+}
+.contact .details{
+    margin-top: 10%;
+}
+.contact .details a{
+    text-align: center;
+    margin: 10px;
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+
+}
+.MBTN{
+    display: block;
+    margin: 10px auto;
+}
+.Notes{
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    padding: 2px;
+    margin: 20px 100px;
+    width: auto;
+}
+.Notes img{
+    padding: 20px;
+    width: 150px;
+    height: 150px;
+
+}
+.nav-option a:hover{
+    color: #E78B48;
+}
